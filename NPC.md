@@ -1,0 +1,2 @@
+`var pgs = api.newNpcData()
+`
