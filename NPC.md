@@ -12,8 +12,8 @@ Here we have declared the variable 'npc', the value for which is the new NPC.
 
 For the NPC to work properly, it also needs to set the texture, model and animation. This can be done as follows:
 
-
 `
+
 
 
 # Actions with NPS
